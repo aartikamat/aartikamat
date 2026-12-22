@@ -10,6 +10,15 @@ ORCID [0009-0000-4781-312X](https://orcid.org/0009-0000-4781-312X) · Website [a
 
 I build measurement infrastructure for what happens *after* algorithmic decisions. Core contributions: the **RED-2400** public benchmark of algorithmically rejected trading events; the **PRFS** (Post-Rejection Follow-up Sampling) methodology, a design for following up the tokens an algorithmic filter rejects (the archived example data come from a simpler production tracker); and open datasets on Solana pump.fun token launches.
 
+## Article
+
+- Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage. IEEE Blockchain Technical Briefs, November 2026: [read the brief (PDF)](https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf) · [IEEE Technical Briefs page](https://blockchain.ieee.org/technical-briefs/)
+
+## Banking datasets (CC-BY-4.0)
+
+- **RBI monetary penalties on banks, 2023-2026: a coded dataset**: [Zenodo 10.5281/zenodo.23681035](https://doi.org/10.5281/zenodo.23681035)
+- **OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025**: [Zenodo 10.5281/zenodo.23501675](https://doi.org/10.5281/zenodo.23501675)
+
 ## Papers (preprints)
 
 - RED-2400: A Public Benchmark of Algorithmically-Rejected Trading Events with Outcome Labels — [arXiv 2605.12151](https://arxiv.org/abs/2605.12151)
