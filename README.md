@@ -2,22 +2,30 @@
 
 **Independent Researcher** — financial-systems risk and controls: auditing financial data and automated financial decisions.
 
-Previously about 16 years at IDBI Bank, India (2006–2022), Assistant Manager to Assistant General Manager (AGM from 2018).
+About 16 years in banking operations and controls at IDBI Bank, India (2006–2022), Assistant Manager to Assistant General Manager (AGM from 2018).
 
 ORCID [0009-0000-4781-312X](https://orcid.org/0009-0000-4781-312X) · Website [aartikamat.github.io](https://aartikamat.github.io) (full list of papers, datasets and software with copy-ready citations)
+
+## Banking datasets (CC-BY-4.0)
+
+- **RBI monetary penalties on banks, 2023-2026: a coded dataset** — each record coded for the control area that failed and for how it failed: [Zenodo 10.5281/zenodo.23681035](https://doi.org/10.5281/zenodo.23681035)
+- **OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025**: [Zenodo 10.5281/zenodo.23501675](https://doi.org/10.5281/zenodo.23501675)
+
+## Article
+
+- Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage. IEEE Blockchain Technical Briefs, November 2026 (technical brief reviewed by the editorial board): [read the brief (PDF)](https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf) · [IEEE Technical Briefs page](https://blockchain.ieee.org/technical-briefs/)
+
+## Peer review
+
+Completed editor-invited manuscript reviews for IEEE Access, the Journal of Trial and Error and PLOS One, and conference reviews for 2027 meetings. Full record on the website.
+
+## Use and citation
+
+Others use my method and data: my PRFS design, my RED-PUMP launch records and the top-3 robustness test of my Hour-Aware study appear in other people's open-source projects, each use dated earlier than any contact from me. Cited by other researchers: eight citing works from six independent sources (none peer-reviewed; as of 24 December 2026).
 
 ## Research
 
 I build measurement infrastructure for what happens *after* algorithmic decisions. Core contributions: the **RED-2400** public benchmark of algorithmically rejected trading events; the **PRFS** (Post-Rejection Follow-up Sampling) methodology, a design for following up the tokens an algorithmic filter rejects (the archived example data come from a simpler production tracker); and open datasets on Solana pump.fun token launches.
-
-## Article
-
-- Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage. IEEE Blockchain Technical Briefs, November 2026: [read the brief (PDF)](https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf) · [IEEE Technical Briefs page](https://blockchain.ieee.org/technical-briefs/)
-
-## Banking datasets (CC-BY-4.0)
-
-- **RBI monetary penalties on banks, 2023-2026: a coded dataset**: [Zenodo 10.5281/zenodo.23681035](https://doi.org/10.5281/zenodo.23681035)
-- **OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025**: [Zenodo 10.5281/zenodo.23501675](https://doi.org/10.5281/zenodo.23501675)
 
 ## Papers (preprints)
 
@@ -39,10 +47,6 @@ I build measurement infrastructure for what happens *after* algorithmic decision
 - [red-2400-reader](https://github.com/aartikamat/red-2400-reader) — legacy reader for the May 2026 JSON-lines file; current RED-2400 files are CSV
 - [post-rejection-sampling](https://github.com/aartikamat/post-rejection-sampling) — PRFS reference implementation
 - [lifecycle-separation-2026](https://github.com/aartikamat/lifecycle-separation-2026) · [silent-killer](https://github.com/aartikamat/silent-killer) — paper reproducibility packages
-
-## Peer review
-
-Completed manuscript reviews, including invited reviews for IEEE Access and the Journal of Trial and Error; reviews verified on Web of Science. Full record on the website.
 
 ## Identifiers
 
